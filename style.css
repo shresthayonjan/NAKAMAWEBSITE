@@ -867,15 +867,18 @@ a {
 
 /* Footer Section CSS Starts Here*/
 .footer {
-  background-color: rgba(255, 255, 255, 0.1); 
+  width: 100%;
+  margin-top: auto;
+  background-color: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
   padding: 1rem 1rem;
   text-align: center;
 }
 
 .social-icons {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 0.8rem;
   margin-bottom: 0.5rem;
@@ -884,6 +887,7 @@ a {
 .social-icons img {
   width: 24px;
   height: 24px;
+  display: block;
   transition: transform 0.2s ease, opacity 0.2s ease;
   cursor: pointer;
 }
@@ -893,7 +897,9 @@ a {
   opacity: 0.8;
 }
 
-footer p {
-  color: #9ca3af; 
+.footer p {
+  margin: 0;
+  color: #9ca3af;
   font-size: 0.875rem;
 }
+/* Footer Section CSS Ends Here*/
