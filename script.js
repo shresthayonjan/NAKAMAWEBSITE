@@ -105,7 +105,7 @@ $(document).ready(function () {
     if (nextSlide > totalSlides) nextSlide = 1;
 
     $('.slide-navigation__txt span[data-order="' + nextSlide + '"]').click();
-  }, 4000);
+  }, 5000);
 });
 
 
